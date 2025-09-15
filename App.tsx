@@ -1,3 +1,4 @@
+// Entry point for the application
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import WelcomeScreen from "./src/components/WelcomeScreen";
 import Home from "./src/components/Home";
